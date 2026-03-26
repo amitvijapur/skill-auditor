@@ -1,0 +1,3 @@
+[submodule "skill-auditor"]
+	path = skill-auditor
+	url = https://github.com/amitvijapur/skill-auditor.git
